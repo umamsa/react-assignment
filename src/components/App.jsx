@@ -1,5 +1,5 @@
-import CoreConcepts from "./components/CoreConcepts";
-import Examples from "./components/Examples";
+import CoreConcepts from "./CoreConcepts";
+import Examples from "./Examples";
 
 function App() {
   return (
